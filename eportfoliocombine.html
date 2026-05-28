@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>CET138 · Full Stack Development ePortfolio | Enhanced Edition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Comprehensive ePortfolio demonstrating Full Stack, HTML, CSS, Bootstrap, and JavaScript with practical examples, interactive demos, and learning reflections.">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <style>
+    :root {
+      --brand-dark: #0f172a;
+      --brand-accent: #d97706;
+      --brand-soft: #fef3c7;
+      --bg-soft: #f8fafc;
+      --card-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+      --transition: all 0.2s ease;
+    }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      scroll-behavior: smooth;
+      color: #1e293b;
+    }
+  
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #e2e8f0; }
+    ::-webkit-scrollbar-thumb { background: #d97706; border-radius: 10px; }
+
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #2d1b0e 100%);
+      color: white;
+      border-bottom: 4px solid #d97706;
+    }
+    .navbar {
+      backdrop-filter: blur(2px);
+      transition: var(--transition);
+    }
+    .navbar-brand {
+      font-weight: 700;
+      background: linear-gradient(120deg, #d97706, #b45309);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .section {
+      padding: 70px 0;
+      transition: var(--transition);
+    }
+    .section-alt {
+      background-color: var(--bg-soft);
+    }
+    h2 u {
+      text-decoration-thickness: 3px;
+      text-underline-offset: 10px;
+      text-decoration-color: #d97706;
+    }
+    pre {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 1.2rem;
+      border-radius: 1rem;
+      font-size: 0.9rem;
+      border-left: 4px solid #d97706;
+      box-shadow: var(--card-shadow);
+      overflow-x: auto;
+    }
+    .card {
+      border: none;
+      border-radius: 1.2rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: var(--card-shadow);
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+    }
+    .btn-primary {
+      background-color: #d97706;
+      border-color: #d97706;
+      font-weight: 600;
+      border-radius: 40px;
+      padding: 0.6rem 1.8rem;
+    }
+    .btn-primary:hover {
+      background-color: #b45309;
+      border-color: #b45309;
+    }
+    .btn-outline-primary {
+      border-color: #d97706;
+      color: #d97706;
+      border-radius: 40px;
+    }
+    .btn-outline-primary:hover {
+      background-color: #d97706;
+      border-color: #d97706;
+    }
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+    }
+    .badge-tech {
+      background: #e2e8f0;
+      color: #0f172a;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      margin-right: 8px;
+    }
+    .list-group-custom li {
+      margin-bottom: 8px;
+      padding: 8px 0;
+      border-bottom: 1px dashed #e2e8f0;
+    }
+    .task-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f1f5f9;
+      margin-bottom: 8px;
+      padding: 8px 12px;
+      border-radius: 60px;
+      transition: 0.2s;
+    }
+    .task-item:hover {
+      background: #e6edf5;
+    }
+    .task-text {
+      font-weight: 500;
+    }
+    .delete-task {
+      background: none;
+      border: none;
+      color: #b91c1c;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .delete-task:hover {
+      transform: scale(1.2);
+      color: #7f1a1a;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top py-2">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-3" href="#top">🎓 CET138 · ePortfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-2">
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#overview"><i class="bi bi-stack"></i> Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#html"><i class="bi bi-code-square"></i> HTML</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#css"><i class="bi bi-palette"></i> CSS</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#bootstrap"><i class="bi bi-bootstrap-fill"></i> Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#javascript"><i class="bi bi-filetype-js"></i> JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="top" class="py-5 text-center">
+    <div class="container py-4">
+      <h1 class="display-4 fw-bold mb-3">Full Stack Development <br> <span class="text-warning">ePortfolio</span></h1>
+      <p class="lead mb-4 w-75 mx-auto">Interactive showcase of <strong>HTML, CSS, Bootstrap, JavaScript</strong> and full-stack fundamentals built with best practices and real-time demos.</p>
+      <a href="#overview" class="btn btn-primary btn-lg px-4 me-2"><i class="bi bi-arrow-down-circle"></i> Explore Modules</a>
+      <a href="#reflection" class="btn btn-outline-light btn-lg px-4">📘 Learning Reflection</a>
+    </div>
+  </header>
+
+  <section id="overview" class="section section-alt">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-7">
+          <h2 class="fw-bold mb-4"><u>Full Stack Architecture</u> <i class="bi bi-diagram-3"></i></h2>
+          <p class="fs-5">A full stack developer handles <strong>frontend</strong>, <strong>backend</strong>, and <strong>database</strong> often including DevOps. This ePortfolio demonstrates front-end mastery while showing awareness of backend integration.</p>
+          <div class="mt-4">
+            <span class="badge-tech"><i class="bi bi-browser-chrome"></i> HTML/CSS</span>
+            <span class="badge-tech"><i class="bi bi-bootstrap-fill"></i> Bootstrap</span>
+            <span class="badge-tech"><i class="bi bi-filetype-js"></i> ES6+ JS</span>
+            <span class="badge-tech"><i class="bi bi-node-plus"></i> Node.js</span>
+            <span class="badge-tech"><i class="bi bi-database"></i> MongoDB/SQL</span>
+          </div>
+          <div class="mt-4 p-3 bg-white rounded-4 shadow-sm">
+            <h5>🖥️ Backend example (Node.js + Express)</h5>
+            <pre class="mt-2"><code>const express = require('express');
+const app = express();
+app.get('/api/message', (req, res) => {
+  res.json({ data: "Full Stack in action!" });
+});
+app.listen(3000);</code></pre>
+            <p class="mb-0 text-muted">Demonstrates API endpoint creation — bridges frontend & database.</p>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="card p-4 bg-white border-0 shadow-lg">
+            <h5><i class="bi bi-database"></i> Database Snapshot</h5>
+            <pre class="bg-dark text-white-50 mb-0">// MongoDB example
+db.users.insert({
+  name: "Adarsha",
+  stack: "MERN"
+});</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="html" class="section">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3"><u>HTML: Semantic Structure</u></h2>
+          <p>Semantic elements (<code>&lt;header&gt;, &lt;section&gt;, &lt;article&gt;, &lt;nav&gt;</code>) improve SEO and accessibility. This portfolio uses proper landmarks and ARIA labels.</p>
+          <pre>&lt;article class="card"&gt;
+  &lt;h2&gt;Semantic Heading&lt;/h2&gt;
+  &lt;p&gt;Meaningful markup benefits screen readers.&lt;/p&gt;
+&lt;/article&gt;</pre>
+          <div class="alert alert-warning mt-3 d-flex align-items-center gap-2">
+            <span>Accessibility note: all images have descriptive alt attributes, form labels are explicitly connected.</span>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card p-4">
+            <h3 class="h5 border-bottom pb-2">Rendered Semantic Block</h3>
+            <article>
+              <h4>📄 Course Concept: Full Stack</h4>
+              <p>HTML provides the <strong>content skeleton</strong> — headings, paragraphs, lists, and interactive elements like buttons & inputs.</p>
+              <ul>
+                <li>Forms: <code>&lt;input&gt;, &lt;textarea&gt;</code></li>
+                <li>Multimedia: <code>&lt;img&gt;, &lt;video&gt;</code></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="css" class="section section-alt">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3"><u>CSS: Styling & Responsive Design</u></h2>
+          <p>Custom properties, Flexbox/Grid, transitions, and media queries create fluid experiences across devices.</p>
+          <pre>:root { --primary: #d97706; }
+.card {
+  transition: transform 0.2s;
+  border-radius: 1.2rem;
+}
+@media (max-width: 768px) {
+  .section { padding: 40px 0; }
+}</pre>
+        </div>
+        <div class="col-lg-6">
+          <div class="card p-4 shadow-sm" style="background: linear-gradient(145deg, #fff, #fdfbf7);">
+            <h3 class="h5 border-bottom pb-2">Styled component showcase</h3>
+            <div class="d-flex flex-wrap gap-3 mt-2">
+              <div class="p-3 rounded-4 shadow-sm" style="background: #d9770610; border-left: 4px solid #d97706;">Modern shadows</div>
+              <div class="p-3 rounded-4 shadow-sm" style="background: #fef3c7;">Custom accent colors</div>
+            </div>
+            <p class="mt-3">CSS Grid & Flexbox used throughout this layout, and <strong>hover effects</strong> make the UI interactive.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bootstrap" class="section">
+    <div class="container">
+      <h2 class="fw-bold mb-3"><u>Bootstrap: Rapid Component Library</u></h2>
+      <p>Responsive grid systems, prebuilt components, and utility classes speed up frontend implementation.</p>
+      
+      <div class="row g-4 mt-2">
+        <div class="col-md-4">
+          <div class="card shadow h-100 border-0">
+            <img src="https://fastly.picsum.photos/id/26/420/300.jpg?hmac=j0wUEGfiwM8PnjlYQG0QbmyRUCUboKdabpOisUCr8I0" class="card-img-top" alt="responsive design landscape" style="height: 180px; object-fit: cover;">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-grid-3x3-gap-fill"></i> Responsive Grid</h5>
+              <p class="card-text">Columns adapt to mobile, tablet, and desktop using responsive breakpoints.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow h-100 border-0">
+            <img src="https://fastly.picsum.photos/id/155/420/300.jpg?hmac=ZDn8GXm9LqJkgRE7hsVn7GJ2WBLcJYvAhl9PqrLJAgM" class="card-img-top" alt="bootstrap utility classes" style="height: 180px; object-fit: cover;">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-brush"></i> Utility Classes</h5>
+              <p class="card-text">Spacing, borders, shadows, typography — all via Bootstrap utility classes.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow h-100 border-0">
+            <img src="https://fastly.picsum.photos/id/169/420/300.jpg?hmac=7MsLsI1CctTbFb_3oUzu0TV6W5t6C9h9nyrYAdp9Z3Q" class="card-img-top" alt="component demo" style="height: 180px; object-fit: cover;">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-puzzle"></i> Pre-built Components</h5>
+              <p class="card-text">Navbars, cards, modals, and accordions deliver clean, consistent interface design configurations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="javascript" class="section section-alt">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3"><u>JavaScript: Interactivity & DOM</u></h2>
+          <p>Event handling, dynamic content routing, runtime form filtering, and client state management drive functional frontend experiences.</p>
+          <pre>// Runtime Validation Logic
+function validateEmail(email) {
+  return /^[^\s@]+@([^\s@]+\.)+[^\s@]+$/.test(email);
+}</pre>
+        </div>
+        <div class="col-lg-6">
+          <div class="card p-3 shadow-sm mb-4">
+            <h4 class="h5 border-bottom pb-2"><i class="bi bi-plus-circle"></i> Basic: Counter & Email Validation</h4>
+            <button id="incBtn" class="btn btn-primary me-2"><i class="bi bi-plus-lg"></i> Increment</button>
+            <span class="fw-bold">Count: <span id="count">0</span></span>
+            <div class="mt-3">
+              <label for="email" class="form-label fw-semibold">Email address</label>
+              <input id="email" type="email" class="form-control" placeholder="adarshaparajuli433@gmail.com">
+              <small id="emailMsg" class="text-muted">Real-time validation</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mt-4">
+        <div class="col-12">
+          <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+            <div class="card-header py-3 border-0 bg-warning bg-opacity-10">
+              <h4 class="mb-0 fw-bold"><i class="bi bi-list-check"></i> Advanced JavaScript: Task Manager</h4>
+              <p class="text-muted mb-0">Demonstrates array updates, structural event listening, and state-driven DOM tree rendering.</p>
+            </div>
+            <div class="card-body">
+              <div class="row g-3">
+                <div class="col-md-7">
+                  <label class="form-label fw-semibold">New task:</label>
+                  <div class="input-group">
+                    <input type="text" id="taskInput" class="form-control" placeholder="e.g., 'Review full stack concepts'">
+                    <button id="addTaskBtn" class="btn btn-success"><i class="bi bi-plus-circle"></i> Add Task</button>
+                  </div>
+                </div>
+                <div class="col-md-5">
+                  <div class="mt-2 mt-md-0">
+                    <span class="badge bg-dark"><i class="bi bi-database"></i> Live Heap Array Storage</span>
+                    <button id="clearAllTasks" class="btn btn-outline-danger btn-sm ms-2"><i class="bi bi-trash3"></i> Remove all</button>
+                  </div>
+                </div>
+              </div>
+              <hr>
+              <h5 class="mt-2">My Task List (<span id="taskCount">0</span> pending)</h5>
+              <div id="taskListContainer" class="mt-3" style="max-height: 280px; overflow-y: auto;">
+                <ul id="taskList" class="list-unstyled mb-0"></ul>
+                <div id="emptyTasksMsg" class="text-muted text-center py-3">No tasks yet — add a task using the form above.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reflection" class="section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="card border-0 shadow-lg p-4" style="background: #fefcf5;">
+            <h2 class="fw-bold mb-3"><i class="bi bi-journal-bookmark-fill text-warning"></i> ePortfolio Reflection & Learning Outcomes</h2>
+            <ul class="list-group list-group-flush bg-transparent">
+              <li class="list-group-item bg-transparent"><i class="bi bi-check-lg text-success"></i> <strong>HTML:</strong> Semantic element layouts, access architecture, landmarks.</li>
+              <li class="list-group-item bg-transparent"><i class="bi bi-check-lg text-success"></i> <strong>CSS:</strong> Layout control properties, smooth rendering transitions.</li>
+              <li class="list-group-item bg-transparent"><i class="bi bi-check-lg text-success"></i> <strong>Bootstrap:</strong> Breakpoint responsiveness grid rules.</li>
+              <li class="list-group-item bg-transparent"><i class="bi bi-check-lg text-success"></i> <strong>JavaScript:</strong> Dynamic tracking states, real-time validations, event propagation filters.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-5 text-center">
+    <div class="container">
+      <h5 class="fw-semibold">CET138 Full Stack Development ePortfolio</h5>
+      <p class="mb-3">© 2026 Adarsha Parajuli — All rights reserved.</p>
+      <a href="#top" class="btn btn-outline-light btn-sm rounded-pill px-4"><i class="bi bi-arrow-up-short"></i> Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <script>
+    // Click Counter Engine
+    let count = 0;
+    const incBtn = document.getElementById("incBtn");
+    const countSpan = document.getElementById("count");
+    if (incBtn) {
+      incBtn.addEventListener("click", () => {
+        count++;
+        countSpan.textContent = count;
+      });
+    }
+
+    // Input Box Regex Email Evaluator
+    const emailInput = document.getElementById("email");
+    const emailMsg = document.getElementById("emailMsg");
+    function validateEmailRegex(email) {
+      return /^[^\s@]+@([^\s@]+\.)+[^\s@]+$/.test(email);
+    }
+    if (emailInput) {
+      emailInput.addEventListener("input", (e) => {
+        const value = e.target.value;
+        if (value === "") {
+          emailMsg.textContent = "Enter an email address…";
+          emailMsg.className = "text-muted";
+        } else if (validateEmailRegex(value)) {
+          emailMsg.textContent = "Valid email format!";
+          emailMsg.className = "text-success fw-semibold";
+        } else {
+          emailMsg.textContent = " Invalid email (example: name@domain.com)";
+          emailMsg.className = "text-danger fw-semibold";
+        }
+      });
+    }
+
+    // Functional State-Driven Array Task Manager
+    let tasks = [];  
+    let nextId = 1;
+
+    const taskInput = document.getElementById("taskInput");
+    const addBtn = document.getElementById("addTaskBtn");
+    const taskListUl = document.getElementById("taskList");
+    const emptyMsgDiv = document.getElementById("emptyTasksMsg");
+    const taskCountSpan = document.getElementById("taskCount");
+    const clearAllBtn = document.getElementById("clearAllTasks");
+
+    function renderTasks() {
+      if (!taskListUl) return;
+      taskListUl.innerHTML = "";
+      if (tasks.length === 0) {
+        emptyMsgDiv.style.display = "block";
+        taskCountSpan.textContent = "0";
+        return;
+      }
+      emptyMsgDiv.style.display = "none";
+      taskCountSpan.textContent = tasks.length;
+
+      tasks.forEach(task => {
+        const li = document.createElement("li");
+        li.className = "task-item";
+        li.setAttribute("data-id", task.id);
+        li.innerHTML = `
+          <span class="task-text"><i class="bi bi-file-text-fill me-2 text-warning"></i>${escapeHtml(task.text)}</span>
+          <button class="delete-task" data-id="${task.id}" aria-label="Delete task"><i class="bi bi-x-circle-fill"></i></button>
+        `;
+        taskListUl.appendChild(li);
+      });
+
+      document.querySelectorAll(".delete-task").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const taskId = parseInt(btn.getAttribute("data-id"));
+          deleteTaskById(taskId);
+        });
+      });
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>]/g, function(m) {
+        if (m === '&') return '&amp;';
+        if (m === '<') return '&lt;';
+        if (m === '>') return '&gt;';
+        return m;
+      });
+    }
+
+    function deleteTaskById(id) {
+      tasks = tasks.filter(task => task.id !== id);
+      renderTasks();
+    }
+
+    function addNewTask() {
+      const taskText = taskInput.value.trim();
+      if (taskText === "") {
+        alert("Please enter a task description.");
+        return;
+      }
+      tasks.push({ id: nextId++, text: taskText });
+      taskInput.value = "";
+      renderTasks();
+    }
+
+    if (addBtn) { addBtn.addEventListener("click", addNewTask); }
+    if (taskInput) {
+      taskInput.addEventListener("keypress", (e) => {
+        if (e.key === "Enter") addNewTask();
+      });
+    }
+    if (clearAllBtn) {
+      clearAllBtn.addEventListener("click", () => {
+        if (tasks.length > 0 && confirm("⚠️ Clear all tasks?")) {
+          tasks = [];
+          nextId = 1;
+          renderTasks();
+        } else if (tasks.length === 0) {
+          alert("No tasks to clear.");
+        }
+      });
+    }
+  
+    renderTasks();
+  </script>
+</body>
+</html>

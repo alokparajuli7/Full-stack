@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>CET138 · Full Stack Development ePortfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+  <nav>
+    <a href="#top">🎓 CET138 · ePortfolio</a>
+    <ul>
+      <li><a href="#overview">Full Stack</a></li>
+      <li><a href="#html">HTML</a></li>
+      <li><a href="#css">CSS</a></li>
+      <li><a href="#bootstrap">Bootstrap</a></li>
+      <li><a href="#javascript">JavaScript</a></li>
+    </ul>
+  </nav>
+
+  <header id="top">
+    <h1>Full Stack Development <br> <span>ePortfolio</span></h1>
+    <p>Interactive showcase of HTML, CSS, Bootstrap, JavaScript and full-stack fundamentals built with best practices and real-time demos.</p>
+    <a href="#overview">Explore Modules</a>
+    <a href="#reflection">📘 Learning Reflection</a>
+  </header>
+
+  <section id="overview">
+    <h2><u>Full Stack Architecture</u></h2>
+    <p>A full stack developer handles frontend, backend, and database often including DevOps. This ePortfolio demonstrates the front-end mastery while showing awareness of backend integration.</p>
+    
+    <div>
+      <h5>🖥️ Backend example (Node.js + Express)</h5>
+      <pre><code>const express = require('express');
+const app = express();
+app.get('/api/message', (req, res) => {
+  res.json({ data: "Full Stack in action!" });
+});
+app.listen(3000);</code></pre>
+    </div>
+
+    <div>
+      <h5>Database Snapshot</h5>
+      <pre>// MongoDB example
+db.users.insert({
+  name: "Adarsha",
+  stack: "MERN"
+});</pre>
+    </div>
+  </section>
+
+  <section id="html">
+    <h2><u>HTML: Semantic Structure</u></h2>
+    <p>Semantic elements improve SEO and accessibility. This portfolio uses proper landmarks and ARIA labels.</p>
+    <pre>&lt;article class="card"&gt;
+  &lt;h2&gt;Semantic Heading&lt;/h2&gt;
+  &lt;p&gt;Meaningful markup benefits screen readers.&lt;/p&gt;
+&lt;/article&gt;</pre>
+
+    <article>
+      <h4>📄 Course Concept: Full Stack</h4>
+      <p>HTML provides the content skeleton — headings, paragraphs, lists, and interactive elements like buttons & inputs.</p>
+      <ul>
+        <li>Forms: input, textarea</li>
+        <li>Multimedia: img, video</li>
+      </ul>
+    </article>
+  </section>
+
+  <footer>
+    <h5>CET138 Full Stack Development ePortfolio</h5>
+    <p>© 2026 Adarsha Parajuli — All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
